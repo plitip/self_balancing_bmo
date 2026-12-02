@@ -61,14 +61,6 @@ Libraries: I2Cdev + MPU6050 (jrowberg/i2cdevlib), PID_v1 (Brett Beauregard), Ada
 - **A minimum motor power** so small corrections actually turn the TT motors.
 - **Drawing the face a few lines per loop**, so a face change never freezes the wheels.
 
-## Faces
-
-Hand-drawn (`faces/`), converted into compact colour runs stored in flash so they fit on the Uno.
-
-| Calm | Nervous |
-|---|---|
-| ![calm](faces/calm.png) | ![nervous](faces/nervous.png) |
-
 ## 3D files
 
 `models/` holds the colour-coded print files (one STL per part, named by colour and quantity). Changes from the original model:
